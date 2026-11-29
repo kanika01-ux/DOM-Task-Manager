@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+</head>
+<body>
+    <nav id="navbar">
+    <h3>Task Manager</h3>
+    <div id="right">
+    <h5>Here's to getting things done!</h5>
+    <i class="ri-moon-line" id="sun"></i>
+    </div>
+    </nav>
+
+    <main class="first">
+    <button id="btn">+ Create New task</button>
+
+    <div class="task-creation">
+        <!-- <div class="task">
+            <div id="text">
+            <h2>Complete DSA</h2>
+            <h6>Study</h6>
+            </div>
+            <div id="functions">
+                <button id="edit">Edit</button>
+                <button id="delete">Delete</button>
+                <button id="complete">Complete</button>
+            </div> -->
+        <!-- </div> -->
+        
+    </div>
+
+
+
+    <div class="form">
+    <div class="form-content">
+
+        <!-- Your existing Task Creation content -->
+
+        <div id="top-form">
+            <h3>Task Creation!</h3>
+            <h3 id="close">×</h3>
+        </div>
+
+        <form>
+            <input type="text" placeholder="What need to be done?" value="already here!">
+
+            <select>
+                <option value="" disabled selected>Choose a Category</option>
+                <option value="study">Study</option>
+                <option value="work">Work</option>
+                <option value="personal">Personal</option>
+                <option value="self-care">Self Care</option>
+            </select>
+
+            <button id="create-btn">Create</button>
+        </form>
+
+    </div>
+</div>
+<button id="clearAll">Clear All</button>
+
+
+<div id="grandparent">
+    <div id="parent">
+        <button id="child">Bubble</button>
+    </div>
+</div>
+
+<div id="grandparentC">
+    <div id="parentC">
+        <button id="childC">Capture</button>
+    </div>
+</div>
+    </main>
+
+    <main class="second">
+
+<section class="render-section">
+
+    <h2>Browser Rendering Pipeline</h2>
+    <p>How a browser converts HTML and CSS into a webpage</p>
+
+    <div class="pipeline">
+
+        <!-- HTML Branch -->
+        <div class="branch">
+            <div class="pipeline-box html-box">HTML</div>
+            <span class="arrow">↓</span>
+
+            <div class="pipeline-box html-box">Parsing</div>
+            <span class="arrow">↓</span>
+
+            <div class="pipeline-box html-box">Tokenization</div>
+            <span class="arrow">↓</span>
+
+            <div class="pipeline-box html-box">DOM Tree</div>
+        </div>
+
+        <!-- CSS Branch -->
+        <div class="branch">
+            <div class="pipeline-box css-box">CSS</div>
+            <span class="arrow">↓</span>
+
+            <div class="pipeline-box css-box">Parsing</div>
+            <span class="arrow">↓</span>
+
+            <div class="pipeline-box css-box">CSSOM Tree</div>
+        </div>
+
+    </div>
+
+    <!-- Merging both branches -->
+    <div class="merge-arrow">↓</div>
+
+    <div class="pipeline-box merge-box">
+        DOM Tree + CSSOM Tree
+    </div>
+
+    <span class="arrow">↓</span>
+
+    <div class="pipeline-box render-box">Render Tree</div>
+    <span class="arrow">↓</span>
+    <div class="pipeline-box final-box">Final Webpage</div>
+
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
